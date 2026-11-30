@@ -1,0 +1,18 @@
+AeroOS - Debian 12 + Openbox + Frutiger Aero (otimizado para 2 GB RAM)
+
+CAMINHO RAPIDO (recomendado, ~10-15 min):
+ 1. Crie a VM: 2 GB RAM, 1-2 CPUs, 16 GB disco, rede NAT, aceleracao 3D desligada.
+ 2. Instale o Debian 12 netinst; em "Selecao de software" desmarque TUDO
+    (nem desktop, nem servidor SSH; so "utilitarios padrao" ou nada).
+ 3. Logado, copie esta pasta para a VM (pendrive/pasta compartilhada/scp) e rode:
+        su -
+        bash /caminho/aeroos/install-aero.sh --user=SEU_USUARIO
+        reboot
+ 4. Pronto: entra direto no desktop Frutiger Aero.
+
+CAMINHO ISO (opcional): sudo bash build-iso.sh  (precisa de internet e ~10 GB livres)
+
+ATALHOS: Ctrl+Esc menu | Super+E arquivos | Super+T terminal | Super+M memoria
+MEMORIA: zram zstd (55%), earlyoom, sysctl afinado, /tmp limitado, Firefox enxuto,
+         barra mostra RAM/zram ao vivo; clique abre a Central de Memoria.
+EFEITOS: menu > Efeitos visuais (Leve / Vidro com blur / Desligado).
